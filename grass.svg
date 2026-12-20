@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 204" preserveAspectRatio="none">
+<defs>
+ <g id="blade"><path d="M0 0Q-8-13-25-16Q-12-20-4-13Q-7-29-15-37Q4-31 7-12Q12-26 24-26L14-11Q31-20 39-16Q24-8 19 0" fill="currentColor"/></g>
+ <g id="flower" fill="#fffef6"><circle cy="-6" r="4.7"/><circle cy="6" r="4.7"/><circle cx="6" r="4.7"/><circle cx="-6" r="4.7"/><circle r="4" fill="#ffbe27"/></g>
+</defs>
+<path d="M476 204Q605 165 747 182T976 179Q1113 160 1200 186V204" fill="#abdf59"/>
+<path d="M577 204Q751 175 850 188Q971 165 1113 188Q1162 161 1200 173V204" fill="#83cd4e"/>
+<g color="#5bb94a">
+<use href="#blade" transform="translate(718 197) scale(1.4)"/><use href="#blade" transform="translate(1069 195) scale(1.26)"/><use href="#blade" transform="translate(1173 190) scale(1.63)"/>
+<use href="#blade" transform="translate(618 207) scale(.8)"/><use href="#blade" transform="translate(38 211) scale(.95)"/>
+</g>
+<g color="#c0ea59">
+<use href="#blade" transform="translate(681 199) scale(.81)"/><use href="#blade" transform="translate(769 199) scale(.87)"/><use href="#blade" transform="translate(999 202) scale(.95)"/>
+<use href="#blade" transform="translate(1103 198) scale(.85)"/><use href="#blade" transform="translate(917 195) scale(.66)"/><use href="#blade" transform="translate(10 207) scale(1.33)"/>
+</g>
+<g color="#70c347"><use href="#blade" x="814" y="211"/><use href="#blade" x="951" y="208"/><use href="#blade" x="1142" y="206"/><use href="#blade" x="74" y="217"/></g>
+<use href="#flower" transform="translate(697 176) rotate(-24) scale(1.14)"/><use href="#flower" transform="translate(668 189) scale(.66)"/>
+<use href="#flower" transform="translate(1053 181) rotate(12) scale(.8)"/><use href="#flower" transform="translate(1138 160) rotate(25) scale(1.15)"/>
+<use href="#flower" transform="translate(1164 174) scale(.65)"/><use href="#flower" transform="translate(41 188) rotate(20) scale(.95)"/>
+<g fill="#fff38b"><circle cx="583" cy="182" r="4"/><circle cx="1082" cy="162" r="3"/><circle cx="1154" cy="146" r="3"/><circle cx="644" cy="168" r="3"/><circle cx="790" cy="192" r="3"/></g>
+</svg>
